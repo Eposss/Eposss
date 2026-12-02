@@ -49,6 +49,16 @@ Turns raw match footage into short highlight clips. I built the detection pipeli
 
 Compared VGG16, VGG19 and ResNet50 on 10,766 images across 5 disease classes. Tuned with Optuna and reached **93.13% test accuracy** with ResNet50. Accepted for presentation at ICOBAR 2025.
 
+### [Alzheimer's Disease Stage Classification from MRI (Research)](https://www.researchgate.net/publication/418021477_Alzheimer%27s_Disease_Stage_Classification_from_MRI_Scans_Using_DINO-ViT_and_Grad-Cam_on_the_OASIS_Dataset)
+`DINOv2` `Vision Transformer` `Grad-CAM++` `OASIS`
+
+Four-class dementia staging (non-demented, very mild, mild, moderate) on 86,437 OASIS MRI images, using a self-supervised DINOv2 Vision Transformer with Grad-CAM++ heatmaps to show which brain regions drive each prediction. Published at ICORIS 2026.
+
+### Stride: Group Motorcycle Touring Companion
+`iOS` `Apple Watch` `Live location` `Group voice`
+
+Keeps a motorcycle touring group together: riders create or join a tour, see every member's live position on a shared map, talk over group voice calls, and follow the route, stops and destination. Includes Touring History, and an Apple Watch view so riders can check on the group without reaching for their phone.
+
 ---
 
 ## More projects
