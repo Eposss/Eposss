@@ -7,7 +7,7 @@ Final-year CS @ BINUS University · iOS Developer @ Apple Developer Academy · J
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcello-evan-wijaya)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:marcello.wijaya002@outlook.com)
-[![App Store](https://img.shields.io/badge/App_Store-Huni-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/id/app/huni-2d-3d-home-survey/id6792491140)
+
 
 </div>
 
@@ -54,7 +54,8 @@ Compared VGG16, VGG19 and ResNet50 on 10,766 images across 5 disease classes. Tu
 
 Four-class dementia staging (non-demented, very mild, mild, moderate) on 86,437 OASIS MRI images, using a self-supervised DINOv2 Vision Transformer with Grad-CAM++ heatmaps to show which brain regions drive each prediction. Published at ICORIS 2026.
 
-### Stride: Group Motorcycle Touring Companion
+### [Stride: Group Motorcycle Touring Companion](https://apps.apple.com/id/app/stride-touring-app/id6835531980
+Stride: Touring App)
 `iOS` `Apple Watch` `Live location` `Group voice`
 
 Keeps a motorcycle touring group together: riders create or join a tour, see every member's live position on a shared map, talk over group voice calls, and follow the route, stops and destination. Includes Touring History, and an Apple Watch view so riders can check on the group without reaching for their phone.
